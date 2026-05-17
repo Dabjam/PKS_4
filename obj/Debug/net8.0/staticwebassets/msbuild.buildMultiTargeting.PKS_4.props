@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\PKS_4.props" />
+</Project>
